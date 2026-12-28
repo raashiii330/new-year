@@ -1,0 +1,13 @@
+RASHID — NEW YEAR 2027 | CRISP TEXT + MODERN YEAR EDITION
+
+Updates:
+- Removed blur effects from text entrances so headings and paragraphs stay crisp.
+- Kept smooth fade/slide scroll reveals without text blur.
+- Redesigned the large 2027 artwork with modern bold typography, clean spacing and a premium scarlet/ivory treatment.
+
+How to use:
+1. Extract this ZIP.
+2. Open index.html in Chrome or Edge.
+3. To update GitHub Pages, replace the old index.html with this one.
+
+Google Fonts need an internet connection.
